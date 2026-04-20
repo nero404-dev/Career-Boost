@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home | Career Boost</title>
+    <link rel="stylesheet" href="index.css">
+    <link rel="stylesheet" href="variables.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <link rel="icon" href="pictures/career_boost_logo.jpg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div id="preloader">
+        <div class="dot-spinner">
+            <div class="dot-spinner__dot"></div>
+            <div class="dot-spinner__dot"></div>
+            <div class="dot-spinner__dot"></div>
+            <div class="dot-spinner__dot"></div>
+            <div class="dot-spinner__dot"></div>
+            <div class="dot-spinner__dot"></div>
+            <div class="dot-spinner__dot"></div>
+            <div class="dot-spinner__dot"></div>
+        </div>
+    </div>
+    
+    <div class="body" id="content" style="display:none;">
+        <!-- your site content (sidenav, etc.) -->
+        <div class="landing">
+            <header class="header" id="hero">
+                <nav>
+                    <div class="nav">
+                        <div class="col col-1">
+                            <div class="logo">
+                                <a href="#" data-target="hero"><img src="pictures/career_boost_logo_cropped.jpg" alt="Logo"></a>
+                            </div>
+                        </div>
+                        <div class="col col-2 resp">
+                            <div class="dashes">
+                                <!-- <span style="cursor:pointer" onclick="openNav()">&#9776;</span> -->
+                                <div class="mob-menu-btn-wrap flex">
+                                    <a class="mob-menu-btn" onclick="openNav()">
+                                        <div class="hamburger">
+                                            <span class="hamburger-line hamburger-line-top"></span>
+                                            <span class="hamburger-line hamburger-line-middle"></span>
+                                            <span class="hamburger-line hamburger-line-bottom"></span>
+                                        </div>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col col-2 desktop">
+                            <!-- <a href="#" data-target="hero">Home</a> -->
+                            <a href="#" data-target="about">About Us</a>
+                            <a href="#" data-target="clients">Clients</a>
+                            <a href="#" data-target="whyus">Why Us</a>
+                            <a href="#" data-target="testimonials">Testimonials</a>
+                            <a href="#" data-target="booking-form">Booking</a>
+                            <a href="#" data-target="contact">Contact</a>
+
+                            <div class="theme-mode">
+                                <div class="checkbox-wrapper-35">
+                                    <input value="private" name="input" id="input" type="checkbox" class="input">
+                                    <label for="input">
+                                        <span class="input-x-text">Dark Mode is </span>
+                                        <span class="input-x-toggletext">
+                                            <span class="input-x-unchecked"><span class="input-x-hiddenlabel">Unchecked: </span>Off</span>
+                                            <span class="input-x-checked"><span class="input-x-hiddenlabel">Checked: </span>On</span>
+                                        </span>
+                                    </label>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </nav>
+
+                <div class="intro">
+                    <div class="in-intro">
+                        <div class="title">
+                            <h2>Career Boost</h2>
+                            <h1>We’re here to boost your career</h1>
+                            <div class="btns">
+                                <div class="btn-1">
+                                    <a href="#" data-target="booking-form"><button>Book Now</button></a>
+                                </div>
+                                <div class="btn-2">
+                                    <a href="#" data-target="about">About Us</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </header>
+        </div>
+    
+        <div id="mySidenav" class="sidenav">
+            <a href="javascript:void(0)" class="closebtn" onclick="closeNav()">&times;</a>
+                
+            <div class="sidenav-links">
+                <!-- <a href="#" data-target="hero">Home</a> -->
+                <a href="#" data-target="about">About Us</a>
+                <a href="#" data-target="clients">Clients</a>
+                <a href="#" data-target="whyus">Why Us</a>
+                <a href="#" data-target="testimonials">Testimonials</a>
+                <a href="#" data-target="booking-form">Booking</a>
+                <a href="#" data-target="contact">Contact</a>
+            </div>
+
+            <div class="theme-mode">
+                <div class="checkbox-wrapper-35">
+                    <input value="private" name="input" id="input" type="checkbox" class="input">
+                    <label for="input">
+                        <span class="input-x-text">Dark Mode is </span>
+                        <span class="input-x-toggletext">
+                            <span class="input-x-unchecked"><span class="input-x-hiddenlabel">Unchecked: </span>Off</span>
+                            <span class="input-x-checked"><span class="input-x-hiddenlabel">Checked: </span>On</span>
+                        </span>
+                    </label>
+                </div>
+            </div>
+
+            <div class="separator">
+                <hr class="line">
+                <img src="pictures/career_boost_logo.jpg" alt="Separator Image" class="separator-image">
+                <hr class="line">
+            </div>
+    
+            <div class="resp-social-links">
+                <a href="https://instagram.com/_career_boost/"><i class="fa fa-instagram" aria-hidden="true"></i></a>
+                <a href="https://www.facebook.com"><i class="fa fa-facebook" aria-hidden="true"></i></a>
+                <!-- <a href="https://www.youtube.com"><i class="fa fa-youtube-play" aria-hidden="true"></i></a> -->
+                <a href="https://www.youtube.com/"><i class="fa fa-youtube-play" aria-hidden="true"></i></a>
+                <a href="https://www.linkedin.com/in/"><i class="fa fa-linkedin" aria-hidden="true"></i></a>
+            </div>
+        </div>
+    
+        <main>
+
+            <div class="wa-note">
+                <a class="whatsapp-float" href="https://l.instagram.com/?u=https%3A%2F%2Fchat.whatsapp.com%2FGKHFGPRCoEtFPXQQxCtJTW%3Fmode%3Dgi_t%26utm_source%3Dig%26utm_medium%3Dsocial%26utm_content%3Dlink_in_bio%26fbclid%3DPAZXh0bgNhZW0CMTEAc3J0YwZhcHBfaWQMMjU2MjgxMDQwNTU4AAGnd3oCUXxu1c0r3nZQIro9IkUd1y5F4Um0HGixJcQyeDs9d4Tel8Xd1sm_bpc_aem_CTRruvU1s-nN6atJr5rtZw&e=AT4r74vpR2nOzt_BVgmjpnvlgONkwlKb9FEJPUVLjEkDoT40YoXF1O35Fc7k3VCag13_BiE57lfXl1ZqQ15lXN216v5AwEr9j_go8uZs4w" target="_blank" title="Chat on WhatsApp"><i class="fa fa-whatsapp" aria-hidden="true"></i>Chat</a>
+            </div>
+
+            <section class="about" id="about">
+                <div class="in-section">
+                    <div class="content">
+                        <div class="intro">
+                            <h3 class="sub-title">Career Boost</h3>
+                            <h1 class="title">Know More About Us</h1>
+    
+                            <div class="text">
+                                <p>We are <b>Career Boost</b>, founded by <a href="https://instagram.com/cyrine.h.j/">Cyrine Jabr</a>. And built on a foundation of research with artificial intelligence.</p>
+                                <p>Our mission is simple yet powerful: to inspire, accelerate, and educate through the transformative power of being online and sociable.</p>
+                                <p>Our team is here to deliver results that matter.</p>
+                                <p>Our ultimate goal? To help you achieve your business objectives and exceed your targets by finding a suitable job for you with the current skills whatever they are, it doesn't even matter.</p>
+
+                                <p>Career Boost Teams specialize in crafting ATS-friendly CVs, LinkedIn profiles and cover letters to help you stand out and succeed in your job search.</p>
+                                <p><b>Let's Grow Together.</b></p>
+                            </div>
+                        </div>
+                        <div class="image">
+                            <img src="gallery/gallery_pictures/career_boost_ss_from_ig_edited.png" alt="Image">
+                        </div>
+                    </div>
+                    <div class="link-container">
+                        <div class="link">
+                            <a href="https://instagram.com/_career_boost/"><span>Instagram</span><div class="arrow-icon arrow-right"></div></a>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- <section class="the-separator">
+                <div class="in-section">
+                    <div class="separator">
+                        <hr class="line">
+                        <img src="pictures/favicon.png" alt="Separator Image" class="separator-image">
+                        <hr class="line">
+                    </div>
+                </div>
+            </section> -->
+
+            <section class="clients" id="clients">
+                <div class="in-section">
+                    <div class="inside-section">
+                        <h3 class="sub-title">Career Boost</h3>
+                        <h1 class="title">Take A Look At List Of Our Clients</h1>
+                    </div>
+                    <div class="clients-logos">
+                        <img src="gallery/gallery_pictures/antoine-khoury-linkedin-profile.png" alt="Image">
+                    </div>
+                    <div class="clients-links">
+                        <a href="https://linkedin.com/in/antoine-khoury-65679a392/">Antoine Khoury</a>
+                        <a href="https://linkedin.com/in/antoine-khoury-65679a392/">Antoine Khoury</a>
+                        <a href="https://linkedin.com/in/antoine-khoury-65679a392/">Antoine Khoury</a>
+                        <a href="https://linkedin.com/in/antoine-khoury-65679a392/">Antoine Khoury</a>
+                        <a href="https://linkedin.com/in/antoine-khoury-65679a392/">Antoine Khoury</a>
+                        <a href="https://linkedin.com/in/antoine-khoury-65679a392/">Antoine Khoury</a>
+                        <a href="https://linkedin.com/in/antoine-khoury-65679a392/">Antoine Khoury</a>
+                        <a href="https://linkedin.com/in/antoine-khoury-65679a392/">Antoine Khoury</a>
+                        <a href="https://linkedin.com/in/antoine-khoury-65679a392/">Antoine Khoury</a>
+                        <a href="https://linkedin.com/in/antoine-khoury-65679a392/">Antoine Khoury</a>
+                        <a href="https://linkedin.com/in/antoine-khoury-65679a392/">Antoine Khoury</a>
+                        <a href="https://linkedin.com/in/antoine-khoury-65679a392/">Antoine Khoury</a>
+                    </div>
+                </div>
+            </section>
+
+            <!-- <section class="the-separator">
+                <div class="in-section">
+                    <div class="separator">
+                        <hr class="line">
+                        <img src="pictures/favicon.png" alt="Separator Image" class="separator-image">
+                        <hr class="line">
+                    </div>
+                </div>
+            </section> -->
+
+            <section class="whyus" id="whyus">
+                <div class="in-section">
+                    <h3 class="sub-title">Career Boost</h3>
+                    <h1 class="title">Why Us? Explore Our Services</h1>
+                    <div class="cats">
+                        <div class="cat">
+                            <h2>ATS-friendly CVs</h2>
+                            <div class="text">
+                                <p>Tailored to pass through applicant tracking systems effortlessly.</p>
+                            </div>
+                        </div>
+                        <div class="cat">
+                            <h2>Optimized LinkedIn Profiles</h2>
+                            <div class="text">
+                                <p>Enhance your professional presence and networking opportunities.</p>
+                            </div>
+                        </div>
+                        <div class="cat">
+                            <h2>Compelling Cover Letters</h2>
+                            <div class="text">
+                                <p>Stand out with personalized and persuasive letters.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="cats">
+                        <div class="cat">
+                            <h2>Expert CV Writing</h2>
+                            <div class="text">
+                                <p>Tailored to your specific industry and career goals.</p>
+                            </div>
+                        </div>
+                        <div class="cat">
+                            <h2>Affordable Rates</h2>
+                            <div class="text">
+                                <p>Quality service without breaking the bank.</p>
+                            </div>
+                        </div>
+                        <div class="cat">
+                            <h2>Satisfaction Guaranteed</h2>
+                            <div class="text">
+                                <p>Revisions until you are completely satisfied.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="testimonials" id="testimonials">
+                <div class="in-section">
+                    <h3 class="sub-title">Career Boost</h3>
+                    <h1 class="title">Testimonials | Opinions & Ratings | Feedbacks</h1>
+                    <div class="cats">
+                        <div class="cat">
+                            <a href="https://instagram.com/_career_boost/">
+                                <div class="image">
+                                    <img src="gallery/gallery_pictures/article-screenshot-1-tr.png" alt="Screenshot">
+                                </div>
+                            </a>
+                            <div class="link-container">
+                                <div class="link">
+                                    <a href="https://instagram.com/_career_boost/"><span>Article</span><div class="arrow-icon arrow-right"></div></a>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- <hr> -->
+                        <div class="cat">
+                            <a href="https://linkedin.com/in/antoine-khoury-65679a392/">
+                                <div class="image">
+                                    <img src="gallery/gallery_pictures/article-screenshot-2-tr.png" alt="Screenshot">
+                                </div>
+                            </a>
+                            <div class="link-container">
+                                <div class="link">
+                                    <a href="https://linkedin.com/in/antoine-khoury-65679a392/"><span>Article</span><div class="arrow-icon arrow-right"></div></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="cats">
+                        <div class="cat">
+                            <a href="https://instagram.com/_career_boost/">
+                                <div class="image">
+                                    <img src="gallery/gallery_pictures/article-screenshot-3-tr.png" alt="Screenshot">
+                                </div>
+                            </a>
+                            <div class="link-container">
+                                <div class="link">
+                                    <a href="https://instagram.com/_career_boost/"><span>Article</span><div class="arrow-icon arrow-right"></div></a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="cat">
+                            <a href="https://linkedin.com/in/antoine-khoury-65679a392/">
+                                <div class="image">
+                                    <img src="gallery/gallery_pictures/article-screenshot-4-tr.png" alt="Screenshot">
+                                </div>
+                            </a>
+                            <div class="link-container">
+                                <div class="link">
+                                    <a href="https://linkedin.com/in/antoine-khoury-65679a392/"><span>Article</span><div class="arrow-icon arrow-right"></div></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="booking-form">
+                <div class="in-section">
+                    <h3 class="sub-title">Career Boost</h3>
+                    <h1 class="title">Fill The Form To Book An Appointment | Feel Free Reaching Us</h1>
+                    <form id="bookingForm">
+                        <div class="row">
+                            <div class="col">
+                                <label>* First Name</label>
+                                <div class="input">
+                                    <input id="firstName" type="text" placeholder="Enter your first name.." title="Required" required>
+                                </div>
+                            </div>
+                            <div class="col">
+                                <label>* Last Name</label>
+                                <div class="input">
+                                    <input id="lastName" type="text" placeholder="Enter your last name.." title="Required" required>
+                                </div>
+                            </div>
+                        </div>
+                    
+                        <div class="row">
+                            <div class="col">
+                                <label>* Phone Number</label>
+                                <div class="input">
+                                    <input id="phone" type="tel" placeholder="Enter your phone number.." title="Required" required>
+                                </div>
+                            </div>
+                            <div class="col">
+                                <label>Email Address</label>
+                                <div class="input">
+                                    <input id="email" type="email" placeholder="Enter your email address.." title="Not Required">
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="row row-3">
+                            <!-- <div class="col">
+                                <input type="reset" value="Reset your form">
+                            </div> -->
+                            <div class="col">
+                                <input type="submit" value="Book Now">
+                            </div>
+                        </div>
+                    </form>
+                </div>
+            </section>
+        </main>
+    
+        <footer id="contact">
+            <div class="footer">
+                <div class="row row-1">
+                    <div class="logo">
+                        <img src="pictures/career_boost_logo.jpg" alt="Restaurant's Logo">
+                    </div>
+                </div>
+                <div class="row row-2">
+                    <div class="col col-1">
+                        <h3>Career Boost</h3>
+                        <p>It's all about being Professional, Well-Structured, Highlighting Your Skills & Experiences Perfectly — Exceptional Work..<br>Thank you for being here with us! We are so grateful & honored as well.</p>
+                        <div class="social-media">
+                            <a href="https://instagram.com/_career_boost/"><i class="fa fa-instagram" aria-hidden="true"></i></a>
+                            <a href="https://www.facebook.com/"><i class="fa fa-facebook" aria-hidden="true"></i></a>
+                            <a href="https://www.youtube.com/"><i class="fa fa-youtube-play" aria-hidden="true"></i></a>
+                            <a href="https://www.linkedin.com/in/"><i class="fa fa-linkedin" aria-hidden="true"></i></a>
+                        </div>
+                    </div>
+                    <div class="col col-3">
+                        <h3>Navigation</h3>
+                        <a href="#" data-target="about">About Us</a>
+                        <a href="#" data-target="clients">Clients</a>
+                        <a href="#" data-target="whyus">Why Us</a>
+                        <a href="#" data-target="testimonials">Testimonials</a>
+                        <a href="#" data-target="booking-form">Booking</a>
+                    </div>
+                    <div class="col col-4">
+                        <h3>General Contact Info</h3>
+                        <a href="mailto:nero404.developer@gmail.com"><i class="fa fa-envelope" aria-hidden="true"></i> General Email: <br>nero404.developer@gmail.com</a>
+                        <a href="tel:+96181085686"><i class="fa fa-phone" aria-hidden="true"></i> General Phone: <br>+961 81 085 686</a>
+                    </div>
+                </div>
+                <div class="separator">
+                    <hr class="line line-1">
+                    <img src="pictures/career_boost_logo_cropped.jpg" alt="Separator Image" class="separator-logo">
+                    <hr class="line line-2">
+                </div>
+                <div class="row row-3">
+                    <div class="col col-1">
+                        <p>&copy; 2026 • Career Boost | All Rights Reserved.</p>
+                    </div>
+                    <div class="col col-2">
+                        <p>Designed & Developed By <a href="https://nero404-dev.github.io/nero404-portfolio/">nero404</a></p>
+                    </div>
+                </div>
+            </div>
+        </footer>
+
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
